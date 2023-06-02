@@ -53,7 +53,7 @@ Welcome to the Yandex-Cloud-serverless-telegram-bot wiki!
 
 In this bot, I decided to collect all possible implementations of bot functions, but I have problems with imagination.
 
-Please, if you have any ideas, please feel free to write, or maybe you can't do something yourself, write too, I will help you in any way I can.
+If you have any ideas, please feel free to write, or maybe you can't do something yourself, write too, I will help you in any way I can.
 
 And also this bot is a good example for hosting on the Yandex cloud ;)
 
