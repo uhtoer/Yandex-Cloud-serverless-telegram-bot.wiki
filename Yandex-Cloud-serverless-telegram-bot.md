@@ -20,7 +20,7 @@
 
 Бот поделен на 3 файла:
 1. `main.py` - основной файл, в котором происходит инициализация бота в облаке так скажем, без него никуда
-2. `common.py` - файл с хендлерами, он создан для удобства (можно конечно все запихнуть в `main.py`, но лучше сделать так, как сделал я, иначе можно запутаться)
+2. `common.py, matvey.py` - файл с хендлерами, он создан для удобства (можно конечно все запихнуть в `main.py`, но лучше сделать так, как сделал я, иначе можно запутаться)
 3. `requirements.txt` - у этого файла есть особое название (я уже не помню), но не суть, этот файл нужен именно в Облаке, потому что без него облако не поймет что нужно скачать библиотеку Aiogram
 
 # Что бот умеет?
@@ -62,9 +62,9 @@ And so let 's get started !!!
 # Bot Structure
 
 The bot is divided into 3 files:
-1. `main.py ` is the main file in which the bot initializes in the cloud, so to speak, without it anywhere
-2. `common.py ` is a file with handlers, it was created for convenience (you can of course stuff everything into `main.py `, but it's better to do as I did, otherwise you can get confused)
-3. `requirements.txt ` - this file has a special name (I don't remember anymore), but not the point, this file is needed in the Cloud, because without it the cloud won't understand that you need to download the Aiogram library
+1. `main.py` - is the main file in which the bot initializes in the cloud, so to speak, without it anywhere
+2. `common.py, matey.py` - is a file with handlers, it was created for convenience (you can of course stuff everything into `main.py `, but it's better to do as I did, otherwise you can get confused)
+3. `requirements.txt` - this file has a special name (I don't remember anymore), but not the point, this file is needed in the Cloud, because without it the cloud won't understand that you need to download the Aiogram library
 
 # What can the bot do?
 
