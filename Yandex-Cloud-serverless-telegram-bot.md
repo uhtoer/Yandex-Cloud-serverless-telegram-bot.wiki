@@ -25,7 +25,7 @@
 
 # Что бот умеет?
 
-На данный момент (03.06.2023) бот знает только ЧаВо =)
+На данный момент (03.07.2023) бот знает только ЧаВо и умеет пересылать отзывы =)
 
 Насчет Анкетирования
 Да оно есть и бот даже отрабатывает начальное сообщение, но вот как реализовать то что я задумал я пока что не знаю
@@ -68,7 +68,7 @@ The bot is divided into 3 files:
 
 # What can the bot do?
 
-At the moment (03.06.2023) the bot only knows the FAQ =)
+At the moment (03.07.2023) the bot only knows the FAQ and is able to forward reviews =)
 
 About the Questionnaire
 Yes, it is there and the bot even works out the initial message, but I don't know yet how to implement what I have in mind
